@@ -57,7 +57,7 @@ export default function VoltrepoPrivacyPolicy() {
           <div><strong className="text-stone-200">Developer:</strong> Otmane El Baghazaoui (Independent Individual Developer)</div>
           <div><strong className="text-stone-200">Privacy Contact Email:</strong> <a href={`mailto:${CONTACT}`} className={link}>{CONTACT}</a></div>
           <div><strong className="text-stone-200">Country of Operation / Jurisdiction:</strong> Morocco</div>
-          <div><strong className="text-stone-200">Policy URL:</strong> <a href={POLICY_URL} className={`${link} font-mono text-xs`}>{POLICY_URL}</a></div>
+          <div><strong className="text-stone-200">Policy URL:</strong> <a href={POLICY_URL} className={`${link} font-mono text-xs break-all`}>{POLICY_URL}</a></div>
         </div>
       </div>
 
