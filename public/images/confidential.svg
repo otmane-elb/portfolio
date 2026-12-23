@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <rect width="390" height="844" fill="#16161a"/>
+  <g fill="none" stroke="#ef233c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="130" y="370" width="130" height="104" rx="18"/>
+    <path d="M155 370v-34a40 40 0 0 1 80 0v34M195 412v20"/>
+  </g>
+  <text x="195" y="540" text-anchor="middle" fill="#f4f4f5" font-family="system-ui, sans-serif" font-size="34" font-weight="600">Confidential</text>
+</svg>

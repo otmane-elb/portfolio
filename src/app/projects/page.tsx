@@ -42,7 +42,7 @@ export default function ProjectsPage() {
                 />
                 <img
                   src={p.image}
-                  alt={`${p.title} screenshot`}
+                  alt={`${p.title} preview`}
                   loading="lazy"
                   className="absolute left-1/2 top-[12%] w-[38%] -translate-x-1/2 rounded-[1.1rem] border-[4px] border-surface-2 shadow-[0_30px_50px_-20px_rgba(0,0,0,0.9)] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-3 group-hover:scale-[1.04]"
                 />

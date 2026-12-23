@@ -21,23 +21,7 @@ export default function PasseportPage() {
         'Added full i18n support (French, Arabic, English) with server-driven translations.',
         'Integrated push notifications for status updates and application milestones.'
       ]}
-      images={[
-        { src: '/images/passeport01.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport02.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport03.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport04.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport05.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport06.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport07.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport08.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport09.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport10.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport11.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport12.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport13.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport14.jpg', alt: 'Passeport Maroc Screenshot' },
-        { src: '/images/passeport15.jpg', alt: 'Passeport Maroc Screenshot' }
-      ]}
+      galleryNote="Screens are confidential. This is an official government application, so its interface can't be shown publicly."
     />
   );
 }

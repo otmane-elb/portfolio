@@ -29,9 +29,9 @@ export const PROJECTS: Project[] = [
     client: 'Ministry of Interior · Netopia',
     year: '2025–26',
     description: 'The official app for Moroccan passport requests: NFC ID scanning, DGSN facial verification, CMI payments and banking-grade security.',
-    image: '/images/passeport01.jpg',
+    image: '/images/confidential.svg',
     tags: ['Gov', 'NFC', 'CMI', 'Security'],
-    screenshots: 15,
+    screenshots: 0,
   },
   {
     id: 'eparapheur',

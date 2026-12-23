@@ -17,6 +17,7 @@ interface CaseStudyLayoutProps {
   contributions: string[];
   videoSrc?: string;
   images?: { src: string; alt: string }[];
+  galleryNote?: string;
 }
 
 function Lightbox({
@@ -92,6 +93,7 @@ export default function CaseStudyLayout({
   contributions,
   videoSrc,
   images = [],
+  galleryNote,
 }: Readonly<CaseStudyLayoutProps>) {
   const pathname = usePathname();
   const [open, setOpen] = useState<number | null>(null);
@@ -248,6 +250,22 @@ export default function CaseStudyLayout({
               </motion.button>
             ))}
           </div>
+        </section>
+      )}
+
+      {galleryNote && (
+        <section className="space-y-10">
+          <Reveal>
+            <h2 className="text-4xl tracking-[-0.045em]">
+              Inter<span className="serif-italic text-accent">face</span>
+            </h2>
+          </Reveal>
+          <Reveal>
+            <div className="flex flex-col items-center gap-5 rounded-2xl border border-line bg-surface px-6 py-16 text-center">
+              <i aria-hidden className="fa-solid fa-lock text-2xl text-accent" />
+              <p className="max-w-md text-lg leading-relaxed text-fg-2">{galleryNote}</p>
+            </div>
+          </Reveal>
         </section>
       )}
 
