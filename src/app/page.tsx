@@ -231,9 +231,9 @@ export default function Home() {
               transition={{ delay: 0.8, duration: 0.8, ease: EASE }}
               className="mt-10 max-w-xl text-lg leading-relaxed text-fg-2"
             >
-              I&apos;m Otmane, a Flutter developer with 5+ years of experience. I shipped{' '}
+              I&apos;m Otmane, a Flutter developer with 5+ years of experience. I built{' '}
               <span className="text-fg">Passeport Maroc</span> for the Ministry of Interior and four other
-              government apps used by citizens across the country.
+              government apps.
             </motion.p>
 
             <motion.div
@@ -308,11 +308,10 @@ export default function Home() {
       {/* ================= STATS ================= */}
       <section>
         <Reveal>
-          <div className="hairline-grid grid-cols-2 lg:grid-cols-4">
+          <div className="hairline-grid grid-cols-1 sm:grid-cols-3">
             {[
               { value: 5, suffix: '+', label: 'Years building with Flutter' },
-              { value: 7, suffix: '+', label: 'Apps shipped to production' },
-              { value: 5, suffix: '', label: 'Government apps delivered' },
+              { value: 5, suffix: '', label: 'Government apps built' },
               { value: 3, suffix: '', label: 'Languages: AR · FR · EN' },
             ].map((s) => (
               <div key={s.label} className="p-6 sm:p-10">
@@ -332,8 +331,8 @@ export default function Home() {
           <div className="space-y-5">
             <SectionLabel index="01">Selected work</SectionLabel>
             <h2 className="text-4xl sm:text-6xl tracking-[-0.045em]">
-              <SplitText text="Apps in the hands" inView />{' '}
-              <SplitText text="of real users." className="serif-italic text-fg-2" delay={0.1} inView />
+              <SplitText text="Apps built for" inView />{' '}
+              <SplitText text="real users." className="serif-italic text-fg-2" delay={0.1} inView />
             </h2>
           </div>
           <Link href="/projects" className="group inline-flex items-center gap-2 text-sm text-fg-2 hover:text-fg">
@@ -357,7 +356,7 @@ export default function Home() {
           <Reveal className="lg:col-span-6 lg:col-start-7 self-end" delay={0.1}>
             <p className="text-lg leading-relaxed text-fg-2">
               Moroccan apps have specific needs: bilingual Arabic/French UX, local payment gateways and strict
-              public-sector security. I&apos;ve delivered all of it in production, from Rabat to Casablanca.
+              public-sector security. I&apos;ve worked on all of it, from Rabat to Casablanca.
             </p>
           </Reveal>
         </div>
